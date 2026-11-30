@@ -1,6 +1,6 @@
 cask "btmux" do
-  version "0.0.226"
-  sha256 "7eb2b386c6ef141adc4ecac21d878bc72c7996ca1f97d793bed249ff7e74082b"
+  version "0.0.227"
+  sha256 "7ac40c8e882d2f7a6ffab726f158d1be4c084aeb244e37e1f476a5605278c835"
 
   url "https://github.com/btmux-dev/btmux/releases/download/v#{version}/btmux-desktop-aarch64-apple-darwin.zip"
   name "btmux"
