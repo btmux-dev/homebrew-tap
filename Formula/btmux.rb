@@ -5,19 +5,19 @@ class Btmux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.236/btmux-aarch64-apple-darwin"
-      sha256 "1c04335cf3c1d8718565380c3b231f97ba9d9b11e36a8f732d52ec8cc3a543b1"
+      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.237/btmux-aarch64-apple-darwin"
+      sha256 "a4d807980181da4e9b0caa6085ed5c2d6a8900225325e27eba4e759fc34d045f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.236/btmux-aarch64-unknown-linux-gnu"
-      sha256 "578c5e6ee5c2d9341ff62e8efdd8aed0630503217ef9faac95cfe116742b9f97"
+      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.237/btmux-aarch64-unknown-linux-gnu"
+      sha256 "07be53ad38165e018750c034b3155b536938d3a805bedf60df8215344bba1fe6"
     end
     on_intel do
-      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.236/btmux-x86_64-unknown-linux-gnu"
-      sha256 "6137f3b982548eca5dbd3658c5a948fe6aa40b759a3760e9ba2f283ee4e1a456"
+      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.237/btmux-x86_64-unknown-linux-gnu"
+      sha256 "e1986ca26b0de5997a6fede200578dced0337a9ec08f303f6d8dda73790c9317"
     end
   end
 
