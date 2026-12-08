@@ -5,19 +5,19 @@ class Btmux < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.243/btmux-aarch64-apple-darwin"
-      sha256 "cc65c5a0393bcba85afd35ec0401c774d026d2dbee528c14bbd3b3f34bdd0ffd"
+      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.244/btmux-aarch64-apple-darwin"
+      sha256 "e75747ff9865a1abcb29237c6a7446f10f56339a2eab087be26574304737da9a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.243/btmux-aarch64-unknown-linux-gnu"
-      sha256 "4bb1a2a4a0b66645d7788cc949e600b3c6e5bfe95a8e033459d8f839e4ab72db"
+      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.244/btmux-aarch64-unknown-linux-gnu"
+      sha256 "a0145dfd8c036dffbe333fd1aedea160baebfe30a359e7dd5a20dd0a420f804f"
     end
     on_intel do
-      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.243/btmux-x86_64-unknown-linux-gnu"
-      sha256 "389a3352dae73164ed35eaca35d22b44c2a39a7bf90e7dc1b0796a67cc462092"
+      url "https://github.com/btmux-dev/btmux/releases/download/v0.0.244/btmux-x86_64-unknown-linux-gnu"
+      sha256 "3b11f6ea451cd64007ac4ecbc80332e1875a04816ad1a6c16021671c3e934979"
     end
   end
 
@@ -27,6 +27,7 @@ class Btmux < Formula
 
   def caveats
     <<~EOS
+      The btmux cask installs this command too; install only one of them.
       A running background service keeps the old version until restarted:
         btmux restart
       If you installed it with an older btmux, re-run `btmux install` once so

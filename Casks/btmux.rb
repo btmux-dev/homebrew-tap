@@ -1,6 +1,6 @@
 cask "btmux" do
-  version "0.0.243"
-  sha256 "34127df43c519b792d610533619aba8f11d9536b6b3dbf5c8f4d558a5e087abe"
+  version "0.0.244"
+  sha256 "592be19a28ded294782c667daeb26707f07a1e423dd9ca8fec4c159fad55fc0b"
 
   url "https://github.com/btmux-dev/btmux/releases/download/v#{version}/btmux-desktop-aarch64-apple-darwin.zip"
   name "btmux"
@@ -8,8 +8,10 @@ cask "btmux" do
   homepage "https://github.com/btmux-dev/btmux"
 
   depends_on arch: :arm64
+  depends_on :macos
 
   app "btmux.app"
+  binary "#{appdir}/btmux.app/Contents/MacOS/btmux"
 
   zap trash: [
     "~/Library/Application Support/btmux-desktop",
