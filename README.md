@@ -1,15 +1,19 @@
 # homebrew-tap
 
-Homebrew tap for [btmux](https://github.com/btmux-dev/btmux), a terminal
+Homebrew tap for [oodi](https://github.com/oodi-dev/oodi), a terminal
 emulator and tmux-style session manager. See the
-[docs](https://btmux-dev.github.io/btmux/start/installation/) for more.
+[docs](https://oodi-dev.github.io/oodi/start/installation/) for more.
 
 ```sh
-brew install --cask btmux-dev/tap/btmux   # desktop app (Apple Silicon macOS)
-brew install btmux-dev/tap/btmux          # server and CLI (Apple Silicon macOS, Linux)
+brew install --cask oodi-dev/tap/oodi   # desktop app (Apple Silicon macOS)
+brew install oodi-dev/tap/oodi          # server and CLI (Apple Silicon macOS, Linux)
 ```
 
 The desktop app is signed and notarized.
 
-The btmux release workflow updates the formula and cask with
-[`scripts/update-homebrew-tap.sh`](https://github.com/btmux-dev/btmux/blob/main/scripts/update-homebrew-tap.sh).
+oodi was called btmux. `brew upgrade` moves btmux installs over; see
+[Moving from btmux](https://github.com/oodi-dev/oodi/releases/tag/v0.0.246)
+first.
+
+The oodi release workflow updates the formula and cask with
+[`scripts/update-homebrew-tap.sh`](https://github.com/oodi-dev/oodi/blob/main/scripts/update-homebrew-tap.sh).
